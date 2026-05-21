@@ -7,7 +7,9 @@
 ### How to use it?
 
 #### 1.download
-> go get -u github.com/TDroyal/redislock
+```bash
+go get -u github.com/TDroyal/redislock
+```
 
 #### 2.example
 ```go
